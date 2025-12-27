@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #3e67a5;
+    color: #333;
+    line-height: 1.6;
+    
+}
+
+header {
+    background: #000000;
+    color: white;
+    padding: 20px;
+}
+
+.pic_profile {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+
+.profile_row {
+    display: flex;
+    flex-direction: column;
+    font-style: italic;
+}
+
+
+.profile_pic {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.about {
+    background: #92acd3;
+    margin: 15px auto;
+    padding: 50px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #EFECE3;
+    font-style: italic;
+}
+.abt_me{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+    
+}
+
+.education {
+    text-align: center;
+    color: #000000;
+}
+
+.edu{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+
+.edu-item {
+    background: #92acd3;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-style: italic;
+}
+
+.edu-item h3 {
+    color: #EFECE3;
+    margin-bottom: 5px;
+}
+
+.edu-item p {
+    font-weight: bold;
+    color: #e3dfd3;
+}
+
+.edu-item span {
+    color: rgb(113, 111, 111);
+    font-size: 14px;
+}
+
+
+.skills{
+    text-align: center;
+    color: #000000;
+}
+.skill{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+.skills ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    list-style: none;
+    max-width: 600px;
+    margin: auto;
+}
+
+.skills li {
+    background: #92acd3;
+    color: #EFECE3;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.my_pr{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    
+}
+
+.pr_des{
+    text-align: center;
+    color: #EFECE3;
+    font-style: italic;
+}
+
+.project {
+    background: #92acd3;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: #000000;
+}
+
+.hobbies {
+    text-align: center;
+    color: #000000;
+}
+
+.hob{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+
+.hob-item {
+    background: #92acd3;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.hob-item h3 {
+    color: #EFECE3;
+    margin-bottom: 5px;
+}
+
+.languages{
+    text-align: center;
+    color: #000000;
+}
+.lan{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+.languages ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    list-style: none;
+    max-width: 600px;
+    margin: auto;
+}
+
+.languages li {
+    background: #92acd3;
+    color: #EFECE3;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+.contact {
+    background: #92acd3;
+    margin: 15px auto;
+    padding: 50px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #EFECE3;
+    text-align: center;
+    font-style: italic;
+    
+}
+.con_det{
+    text-align: center;
+    color: #000000;
+    text-decoration: underline;
+}
+footer {
+    background: #222;
+    color: #FDFAD7;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+@media (max-width: 1200px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+   
+    .pic_profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
