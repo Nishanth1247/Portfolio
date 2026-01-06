@@ -134,6 +134,7 @@ h2 {
     padding: 25px;
     max-width: 650px;
     font-style: italic;
+    color: #c89d9d;
 }
 
 .edu-item h3 {
@@ -153,7 +154,7 @@ h2 {
 
 .skills ul {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
     gap: 20px;
     list-style: none;
     max-width: 700px;
